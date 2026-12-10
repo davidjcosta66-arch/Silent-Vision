@@ -1,0 +1,19 @@
+{
+  "name": "Silent Vision",
+  "short_name": "Silent Vision",
+  "description": "Chat. Connect. Belong.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090611",
+  "theme_color": "#090611",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
